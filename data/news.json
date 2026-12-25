@@ -1,550 +1,550 @@
 {
-  "generated_at": "2026-12-25T11:54:10.565640+09:00",
+  "generated_at": "2026-12-26T02:28:46.795221+09:00",
   "categories": {
     "AI/테크": [
       {
-        "title": "월가 “美 내년 1월부터 금리 두 차례 더 올릴 것”",
-        "summary": "데이터센터 건설 규제와 전력 부족, 투자 자금 조달 부담 등이 변수로 꼽힌다. 주요 투자은행들은 전 세계 AI 모델 관련 매출이 작년 260억달러에서 올해 1360억달러, 내년에는 3760억달러까지 늘어날 것으로 전망했다....",
-        "link": "https://www.chosun.com/economy/economy_general/2026/12/25/B44MCVDLWJFK7FBVV4YMBZYGVY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "title": "플라톤(LAT), 무단 발행 사고 일주일 만에 메인넷 정상화…첫 배치 소각",
+        "summary": "기사 이해를 위해 ai로 제작된 이미지 플라톤(PlatON)은 무단 발행 사고 후 약 일주일 만에 메인넷 가동을... 복구 조건이 된 거버넌스 안건은 불법 발행분 소각이었다. 25일 10시 4분(UTC) 열린 투표에서 검증인들은...",
+        "link": "https://www.jemin.com/news/articleView.html?idxno=855209",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:52:00+09:00",
-        "category": "AI/테크",
-        "query": "AI 규제"
-      },
-      {
-        "title": "서울시의회 유기훈 의원, 자율주행자동차 상용화 제도 정비하고 산업 경...",
-        "summary": "관련 규제 합리화 ▲민간 플랫폼의 실시간 데이터 연계 및 안전·보안 관리 강화 ▲재정지원 및 업무위탁... 이를 통해 자율주행 운행정보를 체계적으로 확보하고 안전운행 관리, 기술 검증 및 자율주행 AI 학습 등에 활용할...",
-        "link": "https://www.cnbizm.com/news/articleView.html?idxno=326077",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:52:00+09:00",
-        "category": "AI/테크",
-        "query": "AI 규제"
-      },
-      {
-        "title": "포천교육지원청, 북부 6개 교육지원청·북부연수원 등과 미래 교육현안...",
-        "summary": "'교사 행정업무 ZERO'·생성형 AI 윤리 기준 등 현장 지원 강화 경기도포천교육지원청(교육장 류귀열)이 경기북부 지역 교육기관 간 협력 체계를 강화하고 미래교육 전환에 속도를 낸다. 25일 포천교육지원청에 띠르면 지난...",
-        "link": "https://www.kgnews.co.kr/news/article.html?no=925087",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:50:00+09:00",
-        "category": "AI/테크",
-        "query": "생성형 AI"
-      },
-      {
-        "title": "[머니플로우] 반도체 레버리지 빼고 앤트로픽·보안·로봇…‘3년만의 ...",
-        "summary": "60주년 맞는 ‘CES 2027’… 국내 증시, 피지컬 AI·로봇 부품주 강세 국내 증시 내부에서는 생성형 AI가 물리적 세계의 로봇과 자율주행으로 확장되는 ‘피지컬 AI’가 새해 핵심 테마로 부상했다. 24일 코스피는...",
-        "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065580260920884",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:46:00+09:00",
-        "category": "AI/테크",
-        "query": "생성형 AI"
-      },
-      {
-        "title": "앤트로픽·스페이스X·SK하이닉스, IPO 조달액 80% 독식",
-        "summary": "르네상스캐피털은 생성형 AI ‘클로드’ 개발사인 미국 앤트로픽이 810억 달러, 일론 머스크 최고경영자(CEO)의 항공우주 기업 스페이스X가 750억 달러, 한국 반도체 기업 SK하이닉스가 270억 달러 순으로 많은...",
-        "link": "https://www.kmib.co.kr/article/20261225500116",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:40:00+09:00",
-        "category": "AI/테크",
-        "query": "생성형 AI"
-      },
-      {
-        "title": "‘몰카’ 우려에 제동 걸린 메타 스마트 안경…규제 신호탄 되나",
-        "summary": "로이터통신은 이번 판결이 네덜란드에만 적용되는 1심 판결이지만 카메라가 장착된 스마트 안경을 대상으로 전 세계에서 나온 규제 가운데 가장 강력한 조치 중 하나라고 평가했다. 메타를 비롯한 기술 기업들이 AI...",
-        "link": "https://economist.co.kr/article/view/ecn202612250004",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:39:00+09:00",
-        "category": "AI/테크",
-        "query": "AI 규제"
-      },
-      {
-        "title": "“오늘 밤 읽고 서명” 트럼프에 中 “단호히 대응”…반도체법 충돌 격...",
-        "summary": "이번 법안은 ‘AI 오버워치법(AI Overwatch Act)’과 ‘칩 보안법(Chip Security Act)’, ‘매치법(MATCH Act)’ 등을... 미국이 동맹국에도 대중국 수출통제 기준을 강화하도록 요구하는 것은 유럽의 무역·규제 결정권을 침해할 수...",
-        "link": "https://www.kmib.co.kr/article/20261225500112",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:36:00+09:00",
-        "category": "AI/테크",
-        "query": "AI 규제"
-      },
-      {
-        "title": "日 증시, 美 AI 반도체 수출 규제 강화 우려 속 혼조",
-        "summary": "닛케이225지수[출처: 연합인포맥스] 일본증시는 간밤 도널드 트럼프 대통령의 인공지능(AI) 반도체 수출 규제 서명 가능성이 전해진 가운데 혼조세를 보였다. 25일 연합인포맥스 세계주가지수(화면번호 6511)에...",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451323",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:32:00+09:00",
-        "category": "AI/테크",
-        "query": "AI 규제"
-      },
-      {
-        "title": "4대 금융지주 조직개편…핵심 키워드는 ‘포용 금융’ ‘디지털 보안’",
-        "summary": "AI로 사이버 위협을 탐지하는 기술부터 생성형 AI 이용 과정의 보안 문제, 양자컴퓨터 시대에 대비한 차세대 암호기술까지 다룬다. 우리금융은 내부통제에 방점을 찍었다. 준법감시인 산하에 정보보호센터를 만들어...",
-        "link": "https://www.seoul.co.kr/news/economy/finance/2026/12/25/20261225500081?wlog_tag3=naver",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:29:00+09:00",
-        "category": "AI/테크",
-        "query": "생성형 AI"
-      },
-      {
-        "title": "경남대, 실리콘밸리서 6박 8일 ‘글로벌 SW 인재육성 프로그램’",
-        "summary": "경남대학교가 세계 기술혁신의 중심지인 미국 실리콘밸리에서 AI·SW 실무교육과 글로벌 산학연계... 구글을 방문해 사내 업무 환경을 살피고 현직자들과 교류했다. 한인 창업 기업인 몰로코와 차트메트릭에서는 글로벌...",
-        "link": "https://www.viva100.com/article/20261225500107",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:28:00+09:00",
-        "category": "AI/테크",
-        "query": "구글 AI"
-      },
-      {
-        "title": "스트라이프 결제체인 '템포', 에이브 V4 품을까…스테이블 1조 넘겼지만...",
-        "summary": "기사 이해를 위해 ai로 제작된 이미지 스트라이프와 패러다임이 인큐베이팅한 결제 특화 레이어1 '템포(Tempo)'에 에이브(Aave) V4를 배치하는 거버넌스 논의가 좁은 초기 설계로 윤곽을 잡았다. 24일(현지시간)...",
-        "link": "https://www.jemin.com/news/articleView.html?idxno=855103",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:28:00+09:00",
+        "pub_date": "2026-12-26T02:18:00+09:00",
         "category": "AI/테크",
         "query": "AI 거버넌스"
       },
       {
-        "title": "살인자 상속 막은 판결, AI가 넘지 말아야 할 선을 긋다",
-        "summary": "난해한 사건에서도 법관의 판단이 원칙에 구속된다는 드워킨의 통찰은, AI 규제에도 산업적 편익을 넘어선 권리 기반의 정당화가 필요함을 시사한다. 공백을 산업계의 편의로 메울 수 없다면, 앞선 장과의 적합성을...",
-        "link": "https://www.kyosu.net/news/articleView.html?idxno=214055",
+        "title": "채굴사 AI 용량 1.5GW 가동…라이엇은 계약 1,151MW 중 25MW만 임대료 낸...",
+        "summary": "이 시설은 AI 개발사 앤트로픽을 지원하는 데 쓰인다. 인도 덕분에 레이크 매리너의 수익 창출 용량은 두 배 이상으로 늘었다.이 개발에는 구글의 금융 지원이 붙었다. 구글은 2025년 8월 플루이드스택의 임대 의무...",
+        "link": "https://www.wikitree.co.kr/articles/1186471",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:28:00+09:00",
+        "pub_date": "2026-12-26T02:10:00+09:00",
+        "category": "AI/테크",
+        "query": "구글 AI"
+      },
+      {
+        "title": "명절에 치던 고스톱으로 저승을 돌파한다! '사신 고스톱' 스토브 출시",
+        "summary": "비버 스튜디오는 게임의 그래픽과 시각적 에셋, 음악 및 음향, 텍스트와 내러티브, 코드, 현지화 등 제작 전반에 생성형 AI를 활용했다고 공개했다. 게임의 규칙과 밸런스, 세계관은 개발팀이 직접 설계했으며 AI를 활용해...",
+        "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229616",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T02:00:00+09:00",
+        "category": "AI/테크",
+        "query": "생성형 AI"
+      },
+      {
+        "title": "쏟아지는 ‘AI 비서’… 쇼핑몰-배달앱 제휴 등 시장 선점 치열",
+        "summary": "메타의 ‘뮤즈’와 네이버의 ‘버드’, 정부의 ‘모두의 AI’ 사업을 통해 SK텔레콤과 카카오, KT가 각각 선보인 AI 비서 3종이다. 여기에 기존 제미나이 앱에 추가된 구글의 ‘제미나이 에이전트’와 이달 초 사전...",
+        "link": "https://www.donga.com/news/Economy/article/all/20261225/135267573/2",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T01:44:00+09:00",
+        "category": "AI/테크",
+        "query": "구글 AI"
+      },
+      {
+        "title": "美오라클, 中과 70억달러 수출계약 이미 취소… “ASML, 매출 10% 타격”",
+        "summary": "중국 기업들은 미국의 수출 규제로 엔비디아의 첨단 AI 반도체 확보가 어려워지자 해외 데이터센터의 연산 능력을 빌려 AI를 학습시켜 왔다. 하지만 미 정부가 이 같은 우회로까지 규제하면서 대규모 계약이 무산되고...",
+        "link": "https://www.donga.com/news/Economy/article/all/20261226/135268477/2",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T01:43:00+09:00",
         "category": "AI/테크",
         "query": "AI 규제"
       },
       {
-        "title": "구글 제미나이, 인도서 장바구니 구성…결제는 제휴 앱",
-        "summary": "구글 지원 문서에 따르면 세 식료품 앱은 인도에서 영어를 쓰는 만 18세 이상 개인 구글 계정 이용자가 대상이다.구글이 검색 AI 모드에서 공개한 사례는 이렇다. 저녁 식단에 필요한 재료 목록을 찍어 올리고 장바구니를...",
-        "link": "http://coinreaders.com/281155",
+        "title": "트럼프, 의회 압박에 ‘거부권’ 접어… 中 “무역질서 파괴 단호 대응...",
+        "summary": "법안이 발효돼도 시행 과정에서 행정부의 권한을 활용해 수출 규제의 파급력을 제한하고, 중국과 일부 동맹국의 반발을 무마하려는 시도로 풀이된다. 실제 반도체법 중 AI 감시법, 즉 오버워치법에 의하면 미국의 저성능...",
+        "link": "https://www.donga.com/news/Inter/article/all/20261226/135268479/2",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:26:00+09:00",
+        "pub_date": "2026-12-26T01:43:00+09:00",
         "category": "AI/테크",
-        "query": "구글 AI"
+        "query": "AI 규제"
       },
       {
-        "title": "클로드 프로젝트끼리 묻는다…첫 전송은 ‘승인’ 필요",
-        "summary": "생성형 AI 클로드를 만든 앤트로픽이 22일(현지시간) 업데이트 안내를 통해, 한 프로젝트의 클로드가 다른 프로젝트의 클로드에게 질문을 보내고 답변을 가져오는 기능을 도입했다고 밝혔다.이 기능은 클로드 앱의...",
-        "link": "http://coinreaders.com/281154",
+        "title": "반도체 죄는 美, 희토류 쥔 中… 무역휴전 살얼음",
+        "summary": "도널드 트럼프 미국 대통령이 최근 미국 의회가 초당적으로 통과시킨 대중(對中) 인공지능(AI) 반도체 수출... 중국의 보복 카드로 희토류 수출 전면 금지, 로봇 기술 수출 규제 등이 거론된다. 홍콩...",
+        "link": "https://www.donga.com/news/Inter/article/all/20261226/135268349/2",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:26:00+09:00",
+        "pub_date": "2026-12-26T01:42:00+09:00",
+        "category": "AI/테크",
+        "query": "AI 규제"
+      },
+      {
+        "title": "죽었다고 게임이 끝난 게 아니다! 유령으로 승리를 빼앗는 '더 던전 클럽...",
+        "summary": "캐릭터 음성은 개발진이 직접 녹음했으며, 게임 제작 과정에 생성형 AI를 활용하지 않았다고 밝혔다. RA 테이블탑은 얼리액세스 기간에 이용자 피드백을 반영해 게임 규칙과 기존 시스템을 개선하고 신규 콘텐츠를...",
+        "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229612",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T01:42:00+09:00",
         "category": "AI/테크",
         "query": "생성형 AI"
       },
       {
-        "title": "4대 금융지주, 내년 조직개편 키워드는 '금융 신뢰' … 포용금융·AI 보...",
-        "summary": "AI 기반 사이버 공격 탐지와 생성형 AI 활용에 따른 정보보호 문제를 비롯해 딥페이크 및 AI 피싱 등 새로운 금융 범죄에 대응하는 연구 기능을 강화할 방침이다. 미래 보안 환경 변화에도 대비한다. 양자컴퓨터 기술...",
-        "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94436",
+        "title": "“몰래 촬영 못 막아”…네덜란드, 메타 AI 안경 첫 판매 금지령",
+        "summary": "삼성전자와 구글, 젠틀몬스터가 협업한 ‘인텔리전트 아이웨어’도 지난 10일부터 국내 판매에 들어갔다. 중국 기업 로키드의 카메라·디스플레이 탑재형 AI 안경도 국내에서 정식으로 판매되고 있다.",
+        "link": "https://www.joongang.co.kr/article/25490919",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:22:00+09:00",
-        "category": "AI/테크",
-        "query": "생성형 AI"
-      },
-      {
-        "title": "삼전닉스 주춤할 때 날았다…'한 달 새 79%' 질주한 종목",
-        "summary": "인공지능(AI) 관련 사업이 재조명되는 모습이다. 25일 한국거래소에 따르면 지난 24일 현대오토에버는 전... 현대차는 구글 모회사 알파벳의 자율주행 자회사 웨이모에도 아이오닉5 공급을 추진하고 있다. 글로벌...",
-        "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612250023&t=NN",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:20:00+09:00",
+        "pub_date": "2026-12-26T01:29:00+09:00",
         "category": "AI/테크",
         "query": "구글 AI"
       },
       {
-        "title": "SoftBank Pauses SB Energy Listing as Ohio Project Seeks Funding",
-        "summary": "S. drive to expand artificial intelligence infrastructure. In Texas, SB Energy and OpenAI have a goal for their planned Milam County campus to become water positive within five years of opening.",
-        "link": "https://econotimes.com/SoftBank-Pauses-SB-Energy-Listing-as-Ohio-Project-Seeks-Funding-1789723",
+        "title": "美 하원 원내총무 에머, '블록체인 규제 명확성 법안' 독립 재발의 예고...",
+        "summary": "기사 이해를 위해 ai로 제작된 이미지 미국 하원에서 다수당 원내총무를 맡고 있는 톰 에머(공화·미네소타) 의원이 다음 의회에서 '블록체인 규제 명확성 법안'(BRCA)을 단독 법안으로 다시 발의하겠다고 밝혔다. 고객...",
+        "link": "https://www.jemin.com/news/articleView.html?idxno=855206",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:18:00+09:00",
+        "pub_date": "2026-12-26T01:14:00+09:00",
+        "category": "AI/테크",
+        "query": "AI 규제"
+      },
+      {
+        "title": "Every Gilded Age Gets the Aesthetic It Deserves",
+        "summary": "(The fashion writer Guy Trebay once called it “the land that style forgot.”) And the Council of Fashion Designers of America just teamed up with OpenAI on an “innovation hub showcase...",
+        "link": "https://www.nytimes.com/2026/12/25/opinion/tech-ceos-taste-fashion.html?partner=naver",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T01:00:00+09:00",
         "category": "AI/테크",
         "query": "OpenAI"
       },
       {
-        "title": "AI, 터닝포인트 왔나..\"이미 인간보다 더 똑똑\"",
-        "summary": "오픈AI와 앤트로픽, 구글, 메타, 엑스AI 등 미국 주요 AI 기업 간 경쟁뿐 아니라 미국과 중국 간 AI 기술패권 경쟁도 이러한 문제를 심화시키고 있다. AI 기술이 국가의 경제적·군사적 경쟁력을 좌우하는 핵심 요소로...",
-        "link": "http://www.4th.kr/news/articleView.html?idxno=2124942",
+        "title": "中, 美 반도체 수출통제법 반발… \"단호히 반격\" 경고",
+        "summary": "미국 의회를 통과한 수출통제 현대화법은 대중국 반도체 규제를 확대하는 내용을 담고 있다. 일본과 네덜란드 등 동맹국에도 반도체 제조장비 수출통제를 미국 수준에 맞추도록 압박하는 '매치법(MATCH Act)'과 첨단 AI...",
+        "link": "https://www.newscj.com/news/articleView.html?idxno=3460727",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:18:00+09:00",
+        "pub_date": "2026-12-26T01:00:00+09:00",
+        "category": "AI/테크",
+        "query": "AI 규제"
+      },
+      {
+        "title": "관세청, 여행자 세관신고 웹 해킹..86만명 개인정보 유출 추정",
+        "summary": "관세청은 인공지능(AI)을 활용한 해킹으로 보고 있다. 관세청은 25일 \"지난 22일... break9874@naver.com *아래는 위 기사를 '구글 번역'으로 번역한 영문 기사의 [전문]...",
+        "link": "http://www.breaknews.com/1264168",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:58:00+09:00",
         "category": "AI/테크",
         "query": "구글 AI"
       },
       {
-        "title": "오픈AI, 첫 AI 기기 출시 임박...한국 마케팅·오프라인 유통 인력 채용",
-        "summary": "생성형 AI 서비스에 이어 하드웨어 시장으로 사업 영역을 확대하는 움직임이다. 24일(현지시간) 미국 경제매체 비즈니스 인사이더(BI)에 따르면 오픈AI는 미국 샌프란시스코 본사에서 오프라인 유통 전략과 매장 내...",
-        "link": "https://www.m-economynews.com/news/article.html?no=74799",
+        "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+        "summary": "companies in the United States — Anthropic, OpenAI and Google — are about six months ahead of China’s models, in terms of cutting-edge capabilities, Western estimates have found. The new...",
+        "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html?partner=naver",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:18:00+09:00",
+        "pub_date": "2026-12-26T00:50:00+09:00",
+        "category": "AI/테크",
+        "query": "OpenAI"
+      },
+      {
+        "title": "존 리 존리의부자학교 대표 \"주식투자 유일한 목적은 노후준비… 직접투...",
+        "summary": "\"증안펀드는 마약 같은 처방\" 2026년 한 해 국내 증시는 전 세계 인공지능(AI)발 반도체 산업 훈풍에 힘입어... 비결로 '규제 철폐'를 꼽았다. 한국 금융업은 법에 열거된 것만 허용하는 '포지티브(Positive) 규제'와 높은...",
+        "link": "https://weekly.chosun.com/news/articleView.html?idxno=61094",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:50:00+09:00",
+        "category": "AI/테크",
+        "query": "AI 규제"
+      },
+      {
+        "title": "英 찰스 3세 \"기술 발전이 인간성의 빛 가려선 안 돼\"…성탄 메시지",
+        "summary": "찰스 3세는 지난 9월엔 엔비디아와 구글 딥마인드, 오픈AI, 앤트로픽 등 주요 기술기업 고위 관계자들과 AI의 미래에 대해 논의했다. 당시 그는 \"AI가 의학·생명과학 분야에서 사람 생명을 구할 수 있지만, 잘못된 이들 손에...",
+        "link": "https://www.news1.kr/world/europe/6398913",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:43:00+09:00",
+        "category": "AI/테크",
+        "query": "구글 AI"
+      },
+      {
+        "title": "광장 떠난 학생들… 온라인서 재결집",
+        "summary": "청년들은 생성형 AI를 활용해 전국 대학 학생총회 개최 현황과 표결 결과를 한눈에 볼 수 있는 사이트도 만들었다. 선거 투·개표 방송처럼 대학별 개회 정족수와 실제 참석 인원, 표결 결과를 실시간으로 확인할 수 있는...",
+        "link": "https://www.chosun.com/national/national_general/2026/12/26/Y4HXC76CFRFTZNEJBLC57MK6NM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:40:00+09:00",
         "category": "AI/테크",
         "query": "생성형 AI"
       },
       {
-        "title": "AI가 바꾸는 신원확인 시장…블록체인 DID 관련주 어디까지 가나",
-        "summary": "생성형 AI가 사람의 얼굴과 목소리, 문서까지 정교하게 만들어내면서 온라인상에서 신원을 위조하거나 다른 사람을 사칭하는 문제가 새로운 보안 과제로 떠오르고 있다. 금융기관의 비대면 계좌 개설, 전자계약...",
-        "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517913",
+        "title": "전술부터 멘탈까지 챙기는 AI 코치, 땀은 대신 못 흘려준다",
+        "summary": "2026 북중미 월드컵 참가국(48개) 모두 국제축구연맹(FIFA)과 레노버가 개발한 생성형 AI 분석 플랫폼을 이용했다는 보도도 나왔다. 이번엔 야구다. 야구는 축구에 비해 플레이가 자주 끊기는 종목이다. 구종 선택, 번트...",
+        "link": "https://www.joongang.co.kr/article/25490893",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:18:00+09:00",
+        "pub_date": "2026-12-26T00:39:00+09:00",
         "category": "AI/테크",
         "query": "생성형 AI"
+      },
+      {
+        "title": "House Lawmakers Urge Financial Firms to Begin Security Upgrade",
+        "summary": "Lawmakers also discussed the transition after a private meeting with OpenAI and Anthropic about research combining artificial intelligence and cryptography.",
+        "link": "https://econotimes.com/House-Lawmakers-Urge-Financial-Firms-to-Begin-Security-Upgrade-1789812",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:38:00+09:00",
+        "category": "AI/테크",
+        "query": "OpenAI"
+      },
+      {
+        "title": "불법촬영 우려… 네덜란드, 메타 ‘AI 안경’ 판매 중단 판결",
+        "summary": "위반시 하루 1억4000만원씩 부과 노르웨이, 공공장소 착용금지 추진 스마트폰을 이을 차세대 디지털 기기로 주목받는 인공지능(AI) 안경이 대중화를 앞두고 각국에서 규제 장벽에 부딪히고 있다. 한국에선 최근 AI 안경을...",
+        "link": "https://www.chosun.com/economy/tech_it/2026/12/26/RCYLNGNJPZBGNN3Z5G4663VWUU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:35:00+09:00",
+        "category": "AI/테크",
+        "query": "AI 규제"
       }
     ],
     "경제": [
       {
-        "title": "‘7만전자·20만닉스’ 전망했던 이주완 \"삼성·SK 실적, 2분기부터 꺾일...",
-        "summary": "24일 코스피 지수가 전장보다 22.99p(0.44%) 오른 5,246.43에 마감했다. 이날 장을 마친 서울 중구 하나은행 딜링룸 현황판에 코스피 지수 등 증시 현황이 표시되고 있다.(사진=연합뉴스) 한편 이 애널리스트는 지난 10월...",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=01535046645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "title": "2027년 증시 폭락한다면?…워런 버핏은 이렇게 했다",
+        "summary": "또 미국 증시의 대표 지수인 S&P500이 과거 전쟁과 경기침체, 팬데믹, 금융위기 등 여러 충격을 겪고도 하락세에서 벗어나 새로운 고점을 기록해 왔다는 점에 주목했다. 그러면서 \"버핏의 투자 인생은 가장 불안하게...",
+        "link": "https://www.newsis.com/view/NISX20261224_0003923270",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:53:00+09:00",
+        "pub_date": "2026-12-26T02:00:00+09:00",
         "category": "경제",
-        "query": "코스피"
+        "query": "미국 증시"
       },
       {
-        "title": "'앤트로픽' 상장 뒤 최고가…스페이스X 시가총액 턱밑 추격",
-        "summary": "▲ 앤트로픽 나스닥 상장 앤트로픽이 나스닥100 지수 편입 직후의 급락을 딛고 상장 후 최고가를 기록하며 스페이스X의 시가총액을 바짝 뒤쫓았습니다. 앤트로픽은 현지 시간 24일 뉴욕증시에서 전 거래일보다 2.7...",
-        "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909664&plink=ORI&cooper=NAVER",
+        "title": "바닥 모를 금값, 올해 30% 추락… “내년 반등” vs “박스권 갇혀”",
+        "summary": "스탠더드앤드푸어스(S&P)500지수가 더 좋은 성과를 보일 것”이라고 조언했다. 귀금속 시장에서는 소비자 불만도 들린다. 금값은 떨어졌다는데 소매 가격이 그만큼 낮아지지 않고 있기 때문이다. 직장인 이성현 씨(37)는...",
+        "link": "https://www.donga.com/news/Economy/article/all/20261225/135267569/2",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:52:00+09:00",
+        "pub_date": "2026-12-26T01:44:00+09:00",
+        "category": "경제",
+        "query": "S&P 500"
+      },
+      {
+        "title": "“은퇴 후에도 월 10만 원 국민연금 납부하면 이익입니다”[은퇴 레시피...",
+        "summary": "연 6% 수익을 내면 국민연금보다 나으니 조기 수령해서 미국 스탠다드앤푸어스(S&P) 500에 투자하는 게 낫다는 사람도 있는데, 손댈 수 있는 현금과 손대지 못하는 국민연금은 큰 차이가 있습니다.”",
+        "link": "https://www.donga.com/news/Economy/article/all/20261226/135267867/2",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T01:43:00+09:00",
+        "category": "경제",
+        "query": "S&P 500"
+      },
+      {
+        "title": "외국인 14조 순매도에 사라진 ‘산타 랠리’… 내년 불확실성 이어질듯",
+        "summary": "거래대금도 연중 최저 수준으로 내려앉아, 미중 무역 휴전 연장으로 연말 랠리 기대감이 커지는 미국 뉴욕 증시와 대비된다. 연말을 맞아 주요 증권사들이 내년 코스피 전망치를 내놓고 있지만, 워낙 편차가 큰...",
+        "link": "https://www.donga.com/news/Economy/article/all/20261225/135268424/2",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T01:42:00+09:00",
+        "category": "경제",
+        "query": "미국 증시"
+      },
+      {
+        "title": "앤트로픽 주가 11.1% 급락 딛고 상장 후 최고가…스페이스X와 시총 격차...",
+        "summary": "나스닥100 지수 편입 직후의 급락을 만회한 끝에 두 회사의 시총 격차는 80억 달러로 좁혀졌다.앤트로픽은... 앤트로픽은 나스닥100 지수에 편입된 21일부터 이틀간 11.1% 하락했다. 이후 이틀 동안은 13.9% 올라 낙폭을...",
+        "link": "https://www.wikitree.co.kr/articles/1186470",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T01:40:00+09:00",
         "category": "경제",
         "query": "나스닥"
       },
       {
-        "title": "서울시의회 이재식 의원, 개선 촉구해 온 '고단기어 따릉이' 시범운영....",
-        "summary": "문화경제 CNB저널 | CNB저널 | 씨앤비저널 서울특별시의회 교통위원회 이재식 의원(국민의힘, 양천 1)이... 이번 시범운영 대상지에는 양천구 목동아파트 2단지(222동 앞, 대여소 번호 4526)를 비롯해 경사도가 높거나 이용...",
-        "link": "https://www.cnbizm.com/news/articleView.html?idxno=326076",
+        "title": "칩피크설·금리…주가는 앞당겨 반영했다",
+        "summary": "코스피 상장사들의 영업이익도 2026년 대비 45.1% 늘어날 것으로 예상된다. 삼성전자와 SK하이닉스의 영업이익... 지난 6월 코스피가 9000포인트를 넘어섰을 때에는 반도체 산업에 대한 낙관론에 이의를 제기하는 것 자체가...",
+        "link": "https://www.joongang.co.kr/article/25490912",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:52:00+09:00",
-        "category": "경제",
-        "query": "서울 아파트"
-      },
-      {
-        "title": "서울 아파트 매매수급 균형 근접…전세는 공급 부족",
-        "summary": "서울 강남 3구에서 시작된 아파트값 약세가 이어지면서 서울 아파트 매매 수요와 공급이 균형에 가까워졌습니다. 한국부동산원에 따르면 이달 셋째 주 서울 아파트 매매수급지수는 100.8로, 지난해 9월 셋째 주 이후...",
-        "link": "http://www.yonhapnewstv.co.kr/news/MYH20261225115044vJp",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:51:00+09:00",
-        "category": "경제",
-        "query": "서울 아파트"
-      },
-      {
-        "title": "강남 일원동 단독주택지에 26층 아파트 들어선다",
-        "summary": "아파트를 지을 수 없었던 서울 강남구 일원동 단독주택지에 최고 26층 아파트가 들어선다. 마포구 성산동에서는 사업성 보정계수를 적용해 모아주택 사업의 수익성을 높인다. 서울시는 전날 열린 제15차...",
-        "link": "https://www.seoul.co.kr/news/publicnews/2026/12/25/20261225500085?wlog_tag3=naver",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:51:00+09:00",
-        "category": "경제",
-        "query": "서울 아파트"
-      },
-      {
-        "title": "리게티컴퓨팅 주가 10.78달러 반등…양자컴퓨터 상용화·수익성 확보 과...",
-        "summary": "크리스마스 전날을 맞아 미국 증시의 정규장 운영 시간이 단축됐다. 정규장 종료 이후 시간외 거래에서는 10.68달러를 기록하며 상승분 일부를 반납했다. 최근 리게티컴퓨팅의 주가는 높은 변동성을 나타내고 있다....",
-        "link": "https://www.jemin.com/news/articleView.html?idxno=855106",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:50:00+09:00",
-        "category": "경제",
-        "query": "미국 증시"
-      },
-      {
-        "title": "부산 범천1-1구역, '힐스테이트 아이코닉' 분양 홍보관 개관",
-        "summary": "한편, 이경익 범천1-1구역 조합장은 \"어려운 부동산 시장 여건 속에서도 유동 인구가 많은 BIFC 인근에 홍보관을 마련했다\"며 \"현재 시공사가 공사를 진행 중이며 \"성공적인 일반분양과 사업 완수를 위해 혼신의 힘을...",
-        "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891987",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:50:00+09:00",
-        "category": "경제",
-        "query": "부동산 시장"
-      },
-      {
-        "title": "[머니플로우] 반도체 레버리지 빼고 앤트로픽·보안·로봇…‘3년만의 ...",
-        "summary": "93, ▲나스닥종합지수는 0.63% 뛴 2만 5187.15로 이틀 연속 동반 강세를 기록했다. 주간 기준으로도 다우(+1.9%), S&P500(+1.8%), 나스닥(+1.2%)이 일제히 올랐다. 반면 ▲필라델피아 반도체지수는 전 거래일 대비 0.90% 내린...",
-        "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065580260920884",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:46:00+09:00",
-        "category": "경제",
-        "query": "나스닥"
-      },
-      {
-        "title": "포스코엠텍 5%대·엘앤에프 2%대 하락…2차전지·리튬주 일제히 밀려",
-        "summary": "지수는 코스피가 22.99포인트 오른 5,246.43(0.44%), 코스닥이 3.30포인트 내린 737.23(0.45%)를 기록했다. 포스코엠텍은 11,410원으로 540원(4.52%) 내린 뒤 애프터마켓에서 11,350원으로 600원(5.02%) 하락하며...",
-        "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639177",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:46:00+09:00",
+        "pub_date": "2026-12-26T01:14:00+09:00",
         "category": "경제",
         "query": "코스피"
       },
       {
-        "title": "IBM 주가 284.53달러 마감…양자컴퓨팅·소프트웨어 성장 기대에 반등",
-        "summary": "미국과 중국의 무역 휴전 연장 소식이 시장 전반의 투자심리 개선에 영향을 미친 가운데 미국 증시는 25일 크리스마스 휴장을 거쳐 28일 거래를 재개한다. 연말 마지막 거래 주간을 앞두고 아이비엠의 소프트웨어...",
-        "link": "https://www.jemin.com/news/articleView.html?idxno=855105",
+        "title": "비트코인 어찌하오리까…60% 폭락에 큰손들 셈법도 엇갈려",
+        "summary": "미국 증시가 크리스마스로 휴장하는 데다 연말 거래량까지 줄어 평소보다 적은 매물에도 가격이 크게 출렁일 수 있다. 비트코인 향방의 불확실성이 커지면서 암호화폐 시장의 큰손들도 엇갈린 투자 행보를 보이고...",
+        "link": "https://www.joongang.co.kr/article/25490908",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:42:00+09:00",
+        "pub_date": "2026-12-26T01:05:00+09:00",
         "category": "경제",
         "query": "미국 증시"
       },
       {
-        "title": "여야, 성탄절 맞아 사랑과 평화 기원...민생·통합 한목소리",
-        "summary": "최 원내수석대변인은 고물가와 내수경제 침체, 불안정한 부동산 시장으로 서민과 청년들의 어려움이 커지고 있다며 이재명 정부의 정책이 민생의 고통을 덜어주지 못하고 있다고 지적했다. 특히 조희대 대법원장...",
-        "link": "https://www.m-economynews.com/news/article.html?no=74800",
+        "title": "서울시, 강남 일원동 단독주택지에 최고 26층 아파트 허용",
+        "summary": "아파트를 지을 수 없던 강남 일원동 단독주택지에는 최고 26층 아파트가 들어선다. 서울시는 24일 열린 제15차 소규모주택정비 통합심의 소위원회에서 강남구 일원동...",
+        "link": "http://www.breaknews.com/1264162",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:40:00+09:00",
-        "category": "경제",
-        "query": "부동산 시장"
-      },
-      {
-        "title": "내년 미국 증시 전망 양극화…S&P500 7000~9000",
-        "summary": "올해 미국과 이란의 전쟁, 인플레이션 재점화, 인공지능(AI) 투자 거품 논란 등으로 금융시장 변동성이 극심했던 가운데 월가 전문가들의 내년 미국 증시 전망이 크게 엇갈리고 있다. 24일(현지시간) 블룸버그통신에...",
-        "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098067",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:34:00+09:00",
-        "category": "경제",
-        "query": "미국 증시"
-      },
-      {
-        "title": "서울 아파트 매매 수급 균형 눈앞...강남 매수세 2년11개월만에 최저",
-        "summary": "12월 셋째 주 매매수급지수 100.8...10주 연속 하락 전세수급지수도 110.6으로 하락...수요 우위는 여전 서울 아파트 매매시장의 수요 우위가 약해지면서 수요와 공급이 균형에 가까워졌다. 강남권 매수세가...",
-        "link": "https://www.mk.co.kr/article/12242755",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:34:00+09:00",
+        "pub_date": "2026-12-26T00:58:00+09:00",
         "category": "경제",
         "query": "서울 아파트"
       },
       {
-        "title": "日 증시, 美 AI 반도체 수출 규제 강화 우려 속 혼조",
-        "summary": "간밤 미국증시에서 AI 반도체에 대한 수출 규제를 강화하는 법안에 트럼프 대통령이 서명할 것이라는 보도가 나오면서 반도체 제조 장비 관련주가 하락한 여파로 풀이된다. 시장에서는 전일 미국증시가 조기...",
-        "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451323",
+        "title": "존 리 존리의부자학교 대표 \"주식투자 유일한 목적은 노후준비… 직접투...",
+        "summary": "직접 투자보다 퇴직연금 운용을 통한 코스피100, S&P500 등 ETF에 투자하는 것이 유리하다.\" - '주가가 오르면 화가 나야 하고, 떨어지면 기뻐해야 한다'고 주장한 이유는. \"예를 들어 30대 직장인이라면 노후 준비를 위해...",
+        "link": "https://weekly.chosun.com/news/articleView.html?idxno=61094",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:32:00+09:00",
+        "pub_date": "2026-12-26T00:50:00+09:00",
         "category": "경제",
-        "query": "미국 증시"
+        "query": "S&P 500"
       },
       {
-        "title": "서울 아파트 평균 매매수급, 수요·공급 동등 수준 근접",
-        "summary": "25일 한국부동산원에 따르면 최근 조사 시점인 12월 셋째 주 기준 서울 아파트 매매수급지수는 평균 100.8을 기록해 수급 일치 기준선인 100에 근접했다. 수급지수는 수요와 공급 비중을 점수화한 수치로, 100을...",
-        "link": "https://www.yna.co.kr/view/PYH20261225017600013?input=1196m",
+        "title": "AI 해킹이 만든 ‘아날로그의 부활’… 프린터 업체 주가 138% 폭등",
+        "summary": "미국 나스닥 시장에서 프린터·복사기 업체 제록스 주가는 12.5% 급등했다. 제록스 주가는 6거래일 동안 138% 폭등했다. 지난 10월 실적 발표 때 “기업들이 프린터 대신 인공지능(AI)에 돈을 쓴다”며 어두운 전망을 했던...",
+        "link": "https://www.chosun.com/economy/tech_it/2026/12/26/SVFUKRO7IBGGTIOOR6Y4O2W3BE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:31:00+09:00",
+        "pub_date": "2026-12-26T00:37:00+09:00",
+        "category": "경제",
+        "query": "나스닥"
+      },
+      {
+        "title": "올 겨울 전남 광주 아파트 시장 곤두박질…5주째 하락",
+        "summary": "올 겨울 전남광주 아파트 매매시장이 곤두박질 치고 있다. 전남광주 아파트 매매가격이 5주 연속... 경기가 0.08% 올랐지만 서울은 0.11% 떨어져 전주(-0.10%)보다 하락폭이 커졌다. 송파구(-0.73%), 강남구(-0.46...",
+        "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098155",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:37:00+09:00",
         "category": "경제",
         "query": "서울 아파트"
       },
       {
-        "title": "'월급 200만원' 30대 간호사…4년 만에 27억 모은 비결",
-        "summary": "부토리는 2018년 서울 성동구 아파트를 시작으로 부동산 시장에 뛰어들었다. 매매가격과 전세보증금의 차액만큼 자기자본을 투입해 주택을 매입하는 이른바 '갭투자' 방식이었다. 이후 투자 대상을 늘려 한때 아파트...",
-        "link": "https://www.hankyung.com/article/2026122519847",
+        "title": "반년새 3145兆 증발… 개미들 웃다 울었다",
+        "summary": "롤러코스터 탄 2026년 증시 올해 코스피는 사상 최고와 반 토막을 한 해에 다 겪었다. 지난 6월 22일 9114.55로 사상 최고 종가를 쓴 뒤 지난달 25일 4697.51까지 48.5% 급강하하며 ‘롤러코스피’라는 오명을 뒤집어썼다....",
+        "link": "https://www.chosun.com/economy/stock-finance/2026/12/26/Y7IDY3FZKVE2TPXTG5FHXJZ5Y4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:31:00+09:00",
+        "pub_date": "2026-12-26T00:35:00+09:00",
+        "category": "경제",
+        "query": "코스피"
+      },
+      {
+        "title": "대통령·장관, 전월세 매물 늘고 있다지만… 주산연 “내년에도 수도권...",
+        "summary": "“임대차 3법 후 반복되는 일시적 현상” 전·월세 매물 2년전보다 16% 줄어 이재명 대통령과 홍지선 국토교통부 장관이 최근 잇달아 “서울 아파트 전·월세 매물이 늘고 있다”고 발언한 가운데, 민간 연구 기관인...",
+        "link": "https://www.chosun.com/economy/real_estate/2026/12/26/R42G2OLVRNFQ3O2OWCJGDCZ74U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:35:00+09:00",
         "category": "경제",
         "query": "서울 아파트"
       },
       {
-        "title": "성탄절 엇갈린 정치권…민주당 '대화·협력' vs 국민의힘 '탄핵 규탄'",
-        "summary": "최수진 원내수석대변인은 논평에서 \"고물가와 내수경제 침체, 불안정한 부동산 시장 앞에 서민과 청년의 시름은 깊어진다\"며 \"이재명정부의 정책은 신뢰를 잃고 민생의 고통을 덜어주지 못하고 있어 안타깝다\"고 날을...",
-        "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323081",
+        "title": "안갯속 빠진 2027년 뉴욕증시… S&P 500 전망치 7,000∼9,000",
+        "summary": "24일(현지시간) 블룸버그 통신 집계에 따르면, 내년 말 스탠더드앤드푸어스(S&P) 500 지수에 대한 월가 전략가들의 최상단과 최하단 전망치 간 격차는 약 30%에 달했다. 이는 2008년 글로벌 금융위기 이후 두 번째로 크게...",
+        "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437150",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:31:00+09:00",
+        "pub_date": "2026-12-26T00:28:00+09:00",
         "category": "경제",
-        "query": "부동산 시장"
+        "query": "S&P 500"
       },
       {
-        "title": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑",
-        "summary": "미국 증시 투자 연감인 '스톡 트레이더스 앨머낵(Stock Trader's Almanac)'에 따르면 S&P500 지수는 지난 1950년 이후 해당 기간 평균 1% 넘게 올랐다. 다만 최근 3년 연속 산타랠리가 나타나지 않은 만큼 올해 연말 증시...",
-        "link": "http://www.newsprime.co.kr/news/article.html?no=760795",
+        "title": "앤트로픽 상장 후 최고가…스페이스X 시총 추격",
+        "summary": "앤트로픽이 나스닥100지수 편입 직후의 급락세를 딛고 상장 이후 최고 종가를 경신했다. 시가총액도 세계... 앤트로픽 주가는 나스닥100지수에 편입된 지난 21일부터 이틀간 11.1% 급락했으나 이후 이틀 동안 13.9...",
+        "link": "http://www.kjdaily.com/article.php?aid=1798212254696358276",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:28:00+09:00",
+        "pub_date": "2026-12-26T00:26:00+09:00",
+        "category": "경제",
+        "query": "나스닥"
+      },
+      {
+        "title": "美 S&P500 기업 자사주 매입 사상 최대 전망",
+        "summary": "자사주 매입은 지난 15년간 미국 증시의 강세장을 뒷받침한 주요 동력 중 하나였다. 다만 올해는 자사주 매입을 주도하는 기업들의 구성이 달라졌다. 아마존과 알파벳, 마이크로소프트, 메타 플랫폼스, 오라클 등 5대...",
+        "link": "http://www.kjdaily.com/article.php?aid=1798212132696355276",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:24:00+09:00",
         "category": "경제",
         "query": "미국 증시"
       },
       {
-        "title": "서울 아파트값 한달째 하락세.. 제주보다 큰 낙폭, 전국 최대",
-        "summary": "한국부동산원은 \"시장 관망 분위기가 유지되는 가운데 일부 선호단지는 상승했으며, 구축 및 주요 단지에서 하락 거래 발생하는 등 서울 전체가 하락했다\"고 설명했습니다. 서울 아파트 매수세도 약해지고...",
-        "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69138?feed=na",
+        "title": "뉴욕증시 상승에도 반도체주 약세…산타랠리 주목",
+        "summary": "미국 증시 통계 연감 '스톡 트레이더스 알마낙'에 따르면 1950년 이후 산타랠리 기간 S&P500지수는 평균 1.3% 상승했다. 다만 최근 3년 연속 산타랠리는 나타나지 않았다. 미·중 무역휴전의 6개월 연장은 연말 증시에...",
+        "link": "http://www.kjdaily.com/article.php?aid=1798211751696360276",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:27:00+09:00",
+        "pub_date": "2026-12-26T00:18:00+09:00",
         "category": "경제",
-        "query": "부동산 시장"
+        "query": "미국 증시"
       },
       {
-        "title": "국민의힘, 성탄절 맞아 \"정부·여당, 국민 섬기는 본연의 자리로\"",
-        "summary": "최 원내수석대변인은 \"기쁨으로 맞아야 할 성탄절이지만 민생의 겨울은 유난히 춥고 길다\"며 \"고물가와 내수경제 침체, 불안정한 부동산 시장 앞에 서민과 청년의 시름은 깊어지고 장바구니를 든 국민의 한숨은 그칠 줄...",
-        "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590043.html",
+        "title": "증권사 코스피 전망의 오차…5,500 예상했지만 9,300 돌파",
+        "summary": "사진=연합뉴스-지난해 말 주요 증권사 11곳, 올해 코스피 3,500∼5,500 전망 -2월 중순 최고 전망치 돌파…6월 한때 9,300선까지 상승 -내년 코스피 예상 범위 4,300∼9,000 국내 주요 증권사들이 내년 코스피 예상...",
+        "link": "http://www.kjdaily.com/article.php?aid=1798211604696356276",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:17:00+09:00",
+        "pub_date": "2026-12-26T00:16:00+09:00",
         "category": "경제",
-        "query": "부동산 시장"
+        "query": "코스피"
+      },
+      {
+        "title": "“아파트는 꿈도 못 꿔” 2030, 빌라 생존 매수…가격도 4억원 넘었다",
+        "summary": "이씨는 “비슷한 값이면 서울 아파트에 전세로 들어가는 게 낫지 않느냐는 부모님의 의견도 있었지만 원하는 곳에서 원하는 조건의 전세 매물을 찾을 수 없었다”며 “게다가 지금처럼 각종 규제가 강한 상황에서는...",
+        "link": "https://www.joongang.co.kr/article/25490867",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:03:00+09:00",
+        "category": "경제",
+        "query": "서울 아파트"
+      },
+      {
+        "title": "[통신리뷰] LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시(12월4...",
+        "summary": "의료 AI 기업 루닛은 코스닥에, 음성 AI 기업 사운드하운드는 미국 나스닥에 상장했고, AI 반도체 기업 리벨리온과 클라우드·AI 인프라 기업 메가존클라우드, 중소사업자 대상 비즈니스·AI 플랫폼 기업...",
+        "link": "https://www.theguru.co.kr/news/article.html?no=111545",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:02:00+09:00",
+        "category": "경제",
+        "query": "나스닥"
       }
     ],
     "시사": [
       {
-        "title": "'맨유 안 갑니다' 이적설 나왔는데 선수가 직접 \"프리미어리그 복귀? 전...",
-        "summary": "이어서 \"왓킨스의 불행한 사우디 생활에서 또 하나의 최악의 순간으로 보인다\"라며 \"지난 11월 왓킨스의 아내 엘리는 중동 분쟁이 지속되는 가운데 사우디아라비아에서 발생한 미사일 공격을 피하기 위해 두 자녀와 함께...",
-        "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701446",
+        "title": "이스라엘 12월 하순에 30도…\"텔아비브 100년 만에 최고 기온\"",
+        "summary": "7도, 20년 만에 최고 기록 기상청장 \"기후변화와 슈퍼 엘니뇨 영향\" 나확진 특파원 = 이스라엘 텔아비브의 기온이 이번 주 섭씨 30도까지 올라 12월 하순 기온으로는 100년 만에 최고치를 기록했다고 이스라엘 기상청이...",
+        "link": "https://www.yna.co.kr/view/AKR20261226001300099?input=1195m",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:53:00+09:00",
-        "category": "시사",
-        "query": "중동 분쟁"
-      },
-      {
-        "title": "[단독] 박수영 “장동혁 내려놔야” 요구에…국힘 의원 텔레방서 반발",
-        "summary": "특히 박 의원은 2028년 총선 승리를 위한 조기 공천의 필요성을 강조하며 장 대표의 사퇴를 요구했다. 그는 “1년 전에 공천을 해야 이길 수 있다고 보기 때문에 1~2월에는 내려놔야 한다”고 말했다. 한 의원의 제명 징계...",
-        "link": "https://www.mk.co.kr/article/12242757",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:42:00+09:00",
-        "category": "시사",
-        "query": "총선"
-      },
-      {
-        "title": "산타, 서울 남산타워 지나 평양까지…71년째 이어진 '하늘길 추적'",
-        "summary": "산타는 우크라이나 키이우와 러시아 모스크바 등에도 방문한 것으로 추적됐다. NORAD가 25일 오전 8시 공개한 집계에서는 전 세계에 배달한 선물이 약 43억 개에 달했다. 어린이의 잘못된 전화 한 통이 바꾼 크리스마스...",
-        "link": "https://www.abcn.kr/news/articleView.html?idxno=96006",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:38:00+09:00",
-        "category": "시사",
-        "query": "우크라이나"
-      },
-      {
-        "title": "국내 대학·기업 노린 '클롭' 랜섬웨어 핵심 조직원 7년여 만에 송환",
-        "summary": "경찰청은 '클롭(CLOP)' 랜섬웨어 조직원인 우크라이나 국적 A씨를 조지아에서 검거한 뒤 범죄인 인도 절차를... 경찰은 20개국과 80여 차례 국제공조 수사를 진행했으며 지난 2021년 6월 우크라이나 키이우에서 한국...",
-        "link": "https://www.newspim.com/news/view/20261225000039",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:36:00+09:00",
-        "category": "시사",
-        "query": "우크라이나"
-      },
-      {
-        "title": "\"이럴 거면 日에 돌려줘\" '평창 金' 피겨 女스타, 선물받은 반려견 근황...",
-        "summary": "\"꼭 일본에 와 주길 바란다\"는 환영의 목소리가 이어졌지만, 우크라이나를 침공한 러시아의 선수를 초청해서는 안 된다는 반발도 있다. 한 누리꾼은 \"이웃 나라 침략을 멈추고 나서 와 주셨으면 한다\"며 \"모국이 다른...",
-        "link": "https://mhnse.com/news/articleView.html?idxno=1750881",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:34:00+09:00",
-        "category": "시사",
-        "query": "우크라이나"
-      },
-      {
-        "title": "트럼프 \"나토 통해 우크라이나에 패트리엇 미사일 지원\"",
-        "summary": "통해 우크라이나에 패트리엇 방공미사일을 우회 지원하겠다고 밝혔다. 블룸버그 통신에 따르면 트럼프 대통령은 이날 플로리다주 마러라고 자택에서 취재진과 만나 우크라이나에는 패트리엇 미사일이 절실히 필요하다며...",
-        "link": "https://www.fnnews.com/news/202612251109364306",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:32:00+09:00",
-        "category": "시사",
-        "query": "우크라이나"
-      },
-      {
-        "title": "[속보] 전남대 출신 이개호, 학생들 훈계…\"조희대 따위 지키려? 충격적...",
-        "summary": "그는 조 대법원장의 12.3 비상계엄 당시 대응과 대선을 앞둔 재판을 문제 삼으면서 \"조희대는 결코 민주투사가 아니\"라고 강조했다. 그러면서 \"조희대가 탄핵을 당하지 않고 평온하게 임기를 마치고 나가면 역사에...",
-        "link": "https://www.pressian.com/pages/articles/2026122511275208877?utm_source=naver&utm_medium=search",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:29:00+09:00",
-        "category": "시사",
-        "query": "대선"
-      },
-      {
-        "title": "경찰, 국내 대학·기업 노린 랜섬웨어 조직원 7년여 만에 송환",
-        "summary": "경찰청은 올해 3월 조지아에서 붙잡힌 우크라이나 국적 A씨를 범죄인 인도 절차를 거쳐 25일 국내로... 2021년 6월에는 미국·우크라이나 수사당국과 함께 우크라이나 수도 키이우에서 압수수색을 벌여 주요 증거물을...",
-        "link": "https://www.hankookilbo.com/news/article/A2026122511070003855?did=NA",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:28:00+09:00",
-        "category": "시사",
-        "query": "우크라이나"
-      },
-      {
-        "title": "'클롭' 랜섬웨어 조직원, 조지아서 검거돼 국내 송환…시스템 720대 암호...",
-        "summary": "인물로 우크라이나 국적인 A씨를 국내로 데려왔다고 밝혔다. 조지아에서 붙잡힌 뒤 범죄인 인도 절차를... 2021년 6월 당시 우크라이나 현지 키이우에서는 한국과 우크라이나, 미국 수사관 등 80여 명이 함께 피의자 집...",
-        "link": "https://www.jemin.com/news/articleView.html?idxno=855102",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:28:00+09:00",
-        "category": "시사",
-        "query": "우크라이나"
-      },
-      {
-        "title": "제2차 공공기관 배치 자료, 진짜인 줄 알았는데 가짜였다?",
-        "summary": "제주지역 국회의원 선거에서는 2004년 제17대 총선부터 제22대 총선까지 6회 연속 민주당 계열이 제주지역 3석을 모두 차지했다. 현 임기가 끝나는 2028년까지 무려 24년이다. 제주특별자치도의회 역시 2018년 제11대부터...",
-        "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604317",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:26:00+09:00",
-        "category": "시사",
-        "query": "총선"
-      },
-      {
-        "title": "국내 대학·기업 공격한 '클롭' 랜섬웨어 우크라인 조직원 송환(종합)",
-        "summary": "경찰청은 '클롭'(CLOP) 랜섬웨어 조직원인 우크라이나 국적 A씨를 조지아에서 검거한 뒤 범죄인인도 절차를... 경찰은 20개국과 80여 차례 국제공조를 벌였으며, 2021년 6월 우크라이나 키이우에서 한국·우크라이나·미국...",
-        "link": "https://www.yna.co.kr/view/AKR20261225011451004?input=1195m",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:26:00+09:00",
-        "category": "시사",
-        "query": "우크라이나"
-      },
-      {
-        "title": "국내 대학·기업 공격해 가상자산 갈취‥'클롭' 랜섬웨어 조직원 국내 ...",
-        "summary": "경찰청이 해킹 조직에서 범죄수익 세탁을 담당한 우크라이나 국적 조직원을 오늘 국내로 송환했습니다. 이... 경찰은 2021년 6월 우크라이나 키이우에서 한국·우크라이나·미국 합동 압수수색을 통해 주요 증거물을...",
-        "link": "https://imnews.imbc.com/news/2026/society/article/10003156_36918.html",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:24:00+09:00",
-        "category": "시사",
-        "query": "우크라이나"
-      },
-      {
-        "title": "[자막뉴스] \"산타, 한반도 다녀가셨네\"…성탄 밤하늘에 제주→서울→평...",
-        "summary": "산타는 불안한 '성탄 휴전'을 이어가는 러시아 모스크바와 우크라이나 키이우에도 들렀습니다. 우리 시간 25일 오전 8시 기준 산타가 지금까지 배달한 선물은 약 43억 개로 집계됐습니다. 산타 추적 이벤트는 1956년...",
-        "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909579&plink=ORI&cooper=NAVER",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:22:00+09:00",
-        "category": "시사",
-        "query": "우크라이나"
-      },
-      {
-        "title": "포화 속에도 피어난 성탄…중동 곳곳 평화 기원",
-        "summary": "베냐민 네타냐후가 물러나고 가디 아이젠코트가 총리로 취임하면서 이스라엘에 들어선 새 정부를 계기로... 그는 이스라엘이 요르단강 서안지구 일대에 건설한 분리장벽 앞에서 기도를 올리기도 했다. 스페인 EFE통신에...",
-        "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098059",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:20:00+09:00",
+        "pub_date": "2026-12-26T02:15:00+09:00",
         "category": "시사",
         "query": "이스라엘"
       },
       {
-        "title": "홍준표 \"이재명 정권의 폭정, 문재인 때보다 심해…그 대가 혹독하게 치...",
-        "summary": "홍 전 시장은 수사 범위가 과거 국민의힘 대선 경선에서 대구시장 경선까지 확대되고 있다고 주장했다. 문재인 정부 당시 가족들이 수사를 받았던 일도 언급하며 \"이재명 정권의 폭정은 그때보다 더 훨씬 심하다\"고 날을...",
-        "link": "https://www.kizmom.com/news/articleView.html?idxno=114894",
+        "title": "'사형 선고' 하시나 前 방글라 총리, 28일 육로 귀국 예정",
+        "summary": "방글라데시 현 정부는 지난 2월 총선에서는 압승한 타리크 라만 방글라데시민족주의당(BNP) 대표가 이끌고 있다. 라만 정부도 아와미연맹 활동 금지 조치를 유지하고 있다.",
+        "link": "https://www.newsis.com/view/NISX20261226_0003924160",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:19:00+09:00",
+        "pub_date": "2026-12-26T01:45:00+09:00",
         "category": "시사",
-        "query": "대선"
+        "query": "총선"
       },
       {
-        "title": "“의심하는 아이에게 보여주세요”…산타, 부산·대전 찍고 서울도 들렀...",
-        "summary": "산타는 불안한 ‘성탄 휴전’을 이어가는 러시아 모스크바와 우크라이나 키이우에도 들렀다. 산타는... 최근에는 전쟁으로 피폐해진 우크라이나를 산타가 방문하지 않을까 걱정하는 우크라이나 어린이의 전화도...",
-        "link": "https://www.mk.co.kr/article/12242751",
+        "title": "바닥 모를 금값, 올해 30% 추락… “내년 반등” vs “박스권 갇혀”",
+        "summary": "각국 중앙은행은 러시아가 우크라이나를 기습 침공한 2022년부터 3년 연속 연간 1000t이 넘는 금을 순매입했다. 금은 전쟁 등 지정학적 위기가 발생할 때 선호되는 안전 자산으로 꼽힌다. 중앙은행이 금을 계속...",
+        "link": "https://www.donga.com/news/Economy/article/all/20261225/135267569/2",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:19:00+09:00",
+        "pub_date": "2026-12-26T01:44:00+09:00",
         "category": "시사",
         "query": "우크라이나"
       },
       {
-        "title": "밴스·해리스, 2028년 美 대선주자 선호도 1위",
-        "summary": "2028년 미국 대통령 선거를 앞두고 공화당에서는 JD 밴스 부통령이, 민주당에서는 카멀라 해리스 전 부통령이 차기 대선 후보 선호도 1위에 올랐다. 양당 모두 경험을 갖춘 정치인이 선두를 차지하면서 차기 대선을 둘러싼...",
-        "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726054",
+        "title": "“한동훈 X물” “장동혁 대표 사퇴해야”… 국힘 또 내전",
+        "summary": "계파색이 옅은 박수영 의원(재선)은 24일 총선 승리를 위해 장 대표가 사퇴해야 한다며 “빠를수록 좋고 (2028년 총선) 1년 전에 공천을 해야 이길 수 있다고 보기 때문에 1∼2월에는 내려놔야 한다”고 밝혔다. 내년 8월...",
+        "link": "https://www.donga.com/news/Politics/article/all/20261225/135268526/2",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:18:00+09:00",
-        "category": "시사",
-        "query": "대선"
-      },
-      {
-        "title": "[국회의원 세비 인상上] 연봉 결정권 내려놓겠다더니…개혁 약속 10년째...",
-        "summary": "22대 총선을 앞두고도 같은 약속이 나왔다. 윤재옥 당시 국민의힘 원내대표는 2024년 2월 국회 교섭단체 대표연설에서 \"세비 셀프 인상은 일하지 않는 국회의 대명사\"라고 꼬집었다. 외부 인사로 독립기구를 꾸려 세비...",
-        "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131974",
-        "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:16:00+09:00",
+        "pub_date": "2026-12-26T01:42:00+09:00",
         "category": "시사",
         "query": "총선"
       },
       {
-        "title": "오세훈, 한동훈과 격차 더 벌렸다…차기 대권 적합도 4주 연속 선두",
-        "summary": "오세훈 서울시장이 12월 한 달간 실시된 차기 대선후보 적합도 조사에서 4주 연속 수치상 1위를 기록했다. 전체 대선후보 적합도가 2주 연속 21%대를 유지한 가운데 범야권 대선후보 적합도에서는 25%를 넘어서며...",
-        "link": "https://www.munhwa.com/article/11641234?ref=naver",
+        "title": "이스라엘, 성탄 전야에도 가자지구 공습…\"하마스 무기제조시설·무기고...",
+        "summary": "이스라엘군이 성탄절 전야인 24일(현지시간) 팔레스타인 가자지구 북부를 공습해 무장정파 하마스의 무기... 타임스오브이스라엘(TOI)과 AP통신 등 외신에 따르면 이스라엘군과 국내 정보기관 신베트는 이날 공동 성명을...",
+        "link": "https://www.fnnews.com/news/202612260133547725",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:11:00+09:00",
+        "pub_date": "2026-12-26T01:37:00+09:00",
+        "category": "시사",
+        "query": "이스라엘"
+      },
+      {
+        "title": "소통 챙기던 대통령…탄핵엔 ‘요란한 침묵’",
+        "summary": "2028년 총선 전망의 동시 추락 현상까지 벌어지는데도 이들 현안에 대해선 언급하지 않고 있다. 평소 거침없이... 한 여권 관계자는 “대통령 지지율은 총선과 직결될 수밖에 없는데 이 상태가 지속되면 이 대통령에 대한...",
+        "link": "https://www.joongang.co.kr/article/25490920",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T01:32:00+09:00",
+        "category": "시사",
+        "query": "총선"
+      },
+      {
+        "title": "[뉴스이슈&비즈] 4대 금융지주 새해 3대 키워드…AI혁신·서민금융·해킹...",
+        "summary": "경찰청은 25일 국제 랜섬웨어 범죄조직 '클롭'(CLOP) 소속 우크라이나 국적 피의자 A씨를 조지아에서 국내로 송환했다고 밝혔다. 클롭 조직은 2019년 2월 국내 대학과 기업 4곳의 주요 시스템 720대를 암호화해 정상적인...",
+        "link": "http://www.issuenbiz.com/news/articleView.html?idxno=83026",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T01:30:00+09:00",
+        "category": "시사",
+        "query": "우크라이나"
+      },
+      {
+        "title": "핀란드 “격추 비행체, 러 미사일인 듯”… 나토·EU, 동부 방어 강화키...",
+        "summary": "스투브 대통령은 요격된 미사일이 러시아가 우크라이나 도시와 에너지 기반 시설을 공격할 때 광범위하게... 러시아 순항미사일로 최종 확인되면, 2022년 2월 우크라이나 전쟁 발발 이후 북유럽·발트해 지역에서 영공을...",
+        "link": "https://biz.chosun.com/international/international_general/2026/12/26/4BRL6HMHLJDITPLBVAQZZTAQJY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T01:29:00+09:00",
+        "category": "시사",
+        "query": "우크라이나"
+      },
+      {
+        "title": "이스라엘, 성탄 전야에도 가자지구 공습…\"하마스 무기공장 파괴\"",
+        "summary": "이스라엘군이 성탄 전날인 24일(현지시간) 팔레스타인 가자지구 북부를 공습해 무장정파 하마스의 무기 제조시설과 무기고를 파괴했다고 밝혔다. 25일 타임스오브이스라엘(TOI)에 따르면 이스라엘군과 정보기관 신베트는...",
+        "link": "https://www.news1.kr/world/middleeast-africa/6398914",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T01:23:00+09:00",
+        "category": "시사",
+        "query": "이스라엘"
+      },
+      {
+        "title": "핀란드 영공서 격추된 비행체, 러시아 순항미사일 KH-101 가능성",
+        "summary": "오르포 총리는 러시아가 우크라이나에서 벌이는 침략전쟁이 주변 지역으로 번지며 무모하고 위험한... 폴리티코 유럽판은 우크라이나 전쟁 중 러시아 순항미사일이 북유럽·발트해 지역으로 들어온 사례가 확인된...",
+        "link": "https://www.jemin.com/news/articleView.html?idxno=855205",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T01:00:00+09:00",
+        "category": "시사",
+        "query": "우크라이나"
+      },
+      {
+        "title": "러시아·우크라이나, 각각 성탄절 휴전 위반 보고",
+        "summary": "러시아와 우크라이나가 25일 서로 상대방의 공격이 있었다고 밝혔습니다. 미군 유럽사령부는 휴전이 유지되고 있으며, 휴전 시작 이후 대규모 장거리 공격은 보고되지 않았다고 전했습니다.러시아와 우크라이나 모두 25일...",
+        "link": "https://www.voakorea.com/a/us-russia-ukraine-ceasefire/8240037.html",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:57:00+09:00",
+        "category": "시사",
+        "query": "우크라이나"
+      },
+      {
+        "title": "핀란드 \"영공서 격추한 비행체, 폭발물 탑재 러 미사일인 듯\"",
+        "summary": "러시아가 우크라이나를 전면 침공하자 그 이듬해 나토에 가입했습니다. 올들어 핀란드에는 경로를 이탈한 드론이 진입하는 일이 여러 차례 벌어지는 등 우크라이나 전쟁의 불똥이 튀고 있습니다. 핀란드 인근...",
+        "link": "https://biz.sbs.co.kr/article_hub/20000355052?division=NAVER",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:52:00+09:00",
+        "category": "시사",
+        "query": "우크라이나"
+      },
+      {
+        "title": "이스라엘, 성탄절 전야 가자 공습…\"하마스 무기 생산시설 파괴\"",
+        "summary": "이스라엘이 성탄절 전야인 24일(현지시간) 가자지구를 공습했다. 가자지구를 장악하고 있는 친(親)이란 성향 팔레스타인 무장정파 하마스의 무기 생산 능력 복구를 막기 위한 공격이었다고 이스라엘은 주장했다....",
+        "link": "https://www.newsis.com/view/NISX20261225_0003924156",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:44:00+09:00",
+        "category": "시사",
+        "query": "이스라엘"
+      },
+      {
+        "title": "푸틴, 성탄 휴전 중 내년 28만6000명 징집령 서명…올해보다 9.6% 늘어",
+        "summary": "블라디미르 푸틴 러시아 대통령이 우크라이나와의 성탄절 휴전이 발효된 가운데 내년도 병력 징집... 대통령령에는 우크라이나 전쟁이나 전선 배치에 관한 언급은 포함되지 않았다. ■ 성탄 휴전 중에도 공세 지속...",
+        "link": "https://www.fnnews.com/news/202612260037500038",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:43:00+09:00",
+        "category": "시사",
+        "query": "우크라이나"
+      },
+      {
+        "title": "다시 불붙은 장동혁 사퇴론… 의원들, 비대위·조기전대 주장",
+        "summary": "옛 친윤계로 분류되는 박 의원은 해당 인터뷰에서 “총선 승리를 위해 장 대표가 내년 1~2월에는 (대표직을) 내려놔야 한다”고 했다. 장 대표의 공식 임기는 내년 8월까지다. 이런 내용을 단체 대화방에 게시한 것도 옛...",
+        "link": "https://www.chosun.com/politics/assembly/2026/12/26/MCYIJTCLJFG3BL5JYX6PWDM7CA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:38:00+09:00",
+        "category": "시사",
+        "query": "총선"
+      },
+      {
+        "title": "100만 민병대·300기 드론 앞에서… 트럼프, 과연 쿠바 때릴까",
+        "summary": "우크라이나가 드론 전력으로 러시아와 맞서는 모습을 지켜본 트럼프 정권 입장에서 쿠바의 드론 전력이 부담스러울 수 있다. 미국이 군사작전을 할 경우 쿠바가 대규모 게릴라전을 이어갈 가능성도 점쳐진다. 쿠바가...",
+        "link": "https://www.chosun.com/international/international_general/2026/12/26/YAB3URJ5RJAX7IOZ4IOWBGNQUU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:35:00+09:00",
+        "category": "시사",
+        "query": "우크라이나"
+      },
+      {
+        "title": "러 “전쟁터 안 보내” 각서 미끼로 외국 청년들 모아 ‘총알받이’ 투...",
+        "summary": "월급 2500달러, 본인·러시아 시민권 취득 가능.” 내년 2월 우크라이나 침공 5주년을 앞둔 러시아가... 합류시키거나 우크라이나 전쟁 지역에 절대 보내지 않겠다”는 각서까지 첨부했다. 그러나 이 기업을 통해...",
+        "link": "https://www.chosun.com/international/international_general/2026/12/26/6SJYM5IY5BAZPDKVLEUTZCVALM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:35:00+09:00",
+        "category": "시사",
+        "query": "우크라이나"
+      },
+      {
+        "title": "[선데이 칼럼] 정치적 자기 구원의 역설",
+        "summary": "수백 년 지적 성찰 산물인 삼권분립 대법원장 탄핵에 중대한 위기 직면 난국을 풀 유일한 길은 대통령 결단 정치공학 넘어 초심으로 돌아가야 이미 짐작하셨겠지만, 그 사람은 다름 아닌 이스라엘의 왕 다윗이었다. 그는...",
+        "link": "https://www.joongang.co.kr/article/25490889",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:34:00+09:00",
+        "category": "시사",
+        "query": "이스라엘"
+      },
+      {
+        "title": "트위터 못 놓는 ‘유아 정치’… 숙의 없애고 양극화 불러",
+        "summary": "성인 사회 유권자들은 민주 선거의 결과를 받아들이고 앞으로 나아가야 하지만 2016년 미국 대선에서... 4년 후엔 트럼프 지지자들이 “부모가 집을 비운 사이 파티를 벌이는 청소년처럼 행동하며” 대선 불복에 나섰다는...",
+        "link": "https://www.chosun.com/culture-life/book/2026/12/26/GOSVN25HOJCDBEAB5IBLXJTDBE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+        "source": "네이버뉴스",
+        "pub_date": "2026-12-26T00:33:00+09:00",
         "category": "시사",
         "query": "대선"
       },
       {
-        "title": "'핵폭탄 버튼' 누를 땐 한마음…탄핵 역풍에 각자도생 나선 민주당",
-        "summary": "일각에선 이 의원의 철회 주장을 '자성'보다는 차기 총선을 의식한 '책임 회피'로 보는 시각도 나오고 있다. 민주당 탄핵소추단 간사인 박주민 의원은 12월22일 CBS 라디오 《박재홍의 한판승부》에서 '총선 준비 체제로...",
-        "link": "https://www.sisajournal.com/news/articleView.html?idxno=398706",
+        "title": "키세스 시위는 성녀화, 핫팩 총회는 악마화… 진보의 선택적 청년팔이",
+        "summary": "2002년 효순이·미선이 사망 사건으로 반미(反美) 감정이 고조된 상태에서 치러진 대선, 386 운동권의 제도권 정치 진출 등 사회상과 묘하게 맞물렸다. 2026년 겨울, 스무 살 학생들이 광장으로 쏟아져 나오고 있다....",
+        "link": "https://www.chosun.com/national/weekend/2026/12/26/GNX5HOWTYRCHRLUC4OE676ERZI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
         "source": "네이버뉴스",
-        "pub_date": "2026-12-25T11:00:00+09:00",
+        "pub_date": "2026-12-26T00:31:00+09:00",
         "category": "시사",
-        "query": "총선"
+        "query": "대선"
       }
     ]
   }
